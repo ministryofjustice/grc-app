@@ -3,14 +3,14 @@ version: "3.8"
 services:
 
   redis:
-    image: redis:latest
+    image: redis:latest@sha256:e490f9a6ba3361161b216cfd6f2fc4126c6e41d63b4c3611fb36dd3f14757030
     container_name: redis
 
   grc_clamav:
-    image: 'clamav/clamav:latest'
+    image: 'clamav/clamav:latest@sha256:cc5dfc094ba3afcec914ce00a860e9263d24ac6625131fc69c943cdd2bae5f56'
 
   grc_db:
-    image: "postgres:14.22"
+    image: "postgres:14.22@sha256:eba8ddbdd837ecfbb6ca8a26d8deec68a2f9b076660102ae641dba0f371c099b"
     container_name: "grc_db"
     ports:
       - "5432:5432"
