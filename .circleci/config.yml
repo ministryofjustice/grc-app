@@ -72,7 +72,7 @@ jobs:
           POSTGRES_DB: grc-application-test
           POSTGRES_PORT: 5432
           POSTGRES_PASSWORD: password
-      - image: redis:latest
+      - image: redis:latest@sha256:e490f9a6ba3361161b216cfd6f2fc4126c6e41d63b4c3611fb36dd3f14757030
     steps:
       - checkout
       - setup_remote_docker
